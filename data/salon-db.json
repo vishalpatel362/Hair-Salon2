@@ -1,0 +1,2506 @@
+{
+  "settings": {
+    "salonName": "Maison Élan Salon & Atelier",
+    "tagline": "Architectural Beauty, Hair Artistry & Holistic Care",
+    "description": "A full-service international salon experience blending precision hair design, bespoke color, nail artistry, botanical facials, bridal couture, and master barbering.",
+    "address": "420 Mercer Avenue, Suite 2B (Sample Placeholder Address)",
+    "cityCountry": "New York, USA · International Demo Flagship",
+    "phone": "+1 (555) 019-2840",
+    "email": "concierge@salon-showcase.demo",
+    "whatsapp": "+1 (555) 019-2840",
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "tiktok": "https://tiktok.com",
+    "googleReviewsUrl": "https://maps.google.com",
+    "heroConceptA": {
+      "headline": "Beauty, Reimagined.",
+      "subheadline": "Discover a world of personalized beauty, exceptional styling and unforgettable experiences.",
+      "announcement": "Sample Showcase · Live Online Booking & Full Admin Management Connected"
+    },
+    "heroConceptB": {
+      "headline": "Your Beauty. Your Universe.",
+      "subheadline": "Step into a creative beauty experience where personal style meets professional artistry.",
+      "announcement": "Interactive 3D Beauty Atelier · Custom Services, Packages & Real-Time Scheduling"
+    },
+    "about": {
+      "story": "Conceived as a serene sanctuary for modern beauty rituals, our atelier brings together master hair colorists, precision stylists, licensed estheticians, nail sculptors, and traditional barbers under one roof.",
+      "philosophy": "We believe every appointment begins with an unhurried consultation—matching face geometry, lifestyle, and hair or skin health with enduring craftsmanship.",
+      "mission": "To deliver elevated, hygienic, and deeply restorative grooming and beauty services tailored to every guest who walks through our doors.",
+      "experienceNote": "Our senior collective brings international editorial, bridal, and studio experience across North America, the UK, and Australia.",
+      "qualityNote": "Hospital-grade sterilization, single-use disposables where required, and sulfate-free botanical formulations define our studio standard.",
+      "techniquesNote": "Hand-painted French balayage, Japanese dry-cutting ergonomics, non-toxic builder gel architecture, and barrier-first dermal therapies.",
+      "interiorImage": "/src/assets/images/salon_interior_luxury_1796483223561.jpg",
+      "stats": [
+        {
+          "id": "st-1",
+          "label": "Service Menu Offerings (Demo)",
+          "value": "100+",
+          "isDemoPlaceholder": true
+        },
+        {
+          "id": "st-2",
+          "label": "Specialist Artisans (Sample)",
+          "value": "5",
+          "isDemoPlaceholder": true
+        },
+        {
+          "id": "st-3",
+          "label": "Dedicated Service Suites (Demo)",
+          "value": "9",
+          "isDemoPlaceholder": true
+        },
+        {
+          "id": "st-4",
+          "label": "Online Scheduling",
+          "value": "24/7",
+          "isDemoPlaceholder": false
+        }
+      ]
+    },
+    "businessHours": [
+      {
+        "day": "Monday",
+        "dayIndex": 1,
+        "openTime": "09:00",
+        "closeTime": "19:00",
+        "breakStart": "13:30",
+        "breakEnd": "14:00",
+        "isClosed": false
+      },
+      {
+        "day": "Tuesday",
+        "dayIndex": 2,
+        "openTime": "09:00",
+        "closeTime": "20:00",
+        "breakStart": "13:30",
+        "breakEnd": "14:00",
+        "isClosed": false
+      },
+      {
+        "day": "Wednesday",
+        "dayIndex": 3,
+        "openTime": "09:00",
+        "closeTime": "20:00",
+        "breakStart": "13:30",
+        "breakEnd": "14:00",
+        "isClosed": false
+      },
+      {
+        "day": "Thursday",
+        "dayIndex": 4,
+        "openTime": "09:00",
+        "closeTime": "21:00",
+        "breakStart": "13:30",
+        "breakEnd": "14:00",
+        "isClosed": false
+      },
+      {
+        "day": "Friday",
+        "dayIndex": 5,
+        "openTime": "09:00",
+        "closeTime": "21:00",
+        "breakStart": "13:30",
+        "breakEnd": "14:00",
+        "isClosed": false
+      },
+      {
+        "day": "Saturday",
+        "dayIndex": 6,
+        "openTime": "08:30",
+        "closeTime": "19:00",
+        "isClosed": false
+      },
+      {
+        "day": "Sunday",
+        "dayIndex": 0,
+        "openTime": "10:00",
+        "closeTime": "17:00",
+        "isClosed": false,
+        "holidayNote": "By appointment · Reduced holiday hours apply on public holidays"
+      }
+    ],
+    "giftCardDemoEnabled": true,
+    "giftCardAmounts": [
+      50,
+      100,
+      150,
+      250,
+      500
+    ],
+    "loyaltyDemoEnabled": true,
+    "policies": {
+      "privacy": "Guest contact details submitted during booking or inquiries are used solely to coordinate appointments and studio communications. No payment card data is stored in this demonstration environment.",
+      "terms": "All sample prices shown are illustrative USD estimates editable in the Admin Dashboard. Final service quotes may reflect hair length, density, or custom consultation adjustments.",
+      "cancellation": "We kindly request at least 24 hours notice for rescheduling or cancellations so reserved stylist time can be offered to another guest."
+    }
+  },
+  "categories": [
+    {
+      "id": "cat-hair",
+      "name": "Hair Services",
+      "slug": "hair-services",
+      "description": "Precision haircuts, dimensional balayage, keratin smoothing, scalp rituals, and editorial styling.",
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "cat-barber",
+      "name": "Barber and Grooming",
+      "slug": "barber-and-grooming",
+      "description": "Tailored fades, beard architecture, straight-razor line-ups, and relaxing hot towel shaves.",
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "cat-nails",
+      "name": "Nail Services",
+      "slug": "nail-services",
+      "description": "Clean cuticle care, gel-X extensions, pearl chrome finishes, spa pedicures, and bespoke nail art.",
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "cat-brows",
+      "name": "Eyebrows and Eyelashes",
+      "slug": "eyebrows-and-eyelashes",
+      "description": "Architectural brow threading, lamination, keratine lash lifts, and featherlight classic or volume extensions.",
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "cat-facial",
+      "name": "Facial and Skincare",
+      "slug": "facial-and-skincare",
+      "description": "Barrier-restoring clinical facials, enzymatic resurfacing, LED sculpting, and custom skin consultations.",
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "cat-makeup",
+      "name": "Makeup and Bridal",
+      "slug": "makeup-and-bridal",
+      "description": "Luminous glass-skin bridal artistry, red-carpet looks, photoshoot glam, and private bridal trials.",
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "cat-waxing",
+      "name": "Waxing and Threading",
+      "slug": "waxing-and-threading",
+      "description": "Gentle low-temperature chamomile hard wax and precision cotton-thread sculpting for sensitive skin.",
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "cat-spa",
+      "name": "Spa and Massage",
+      "slug": "spa-and-massage",
+      "description": "Restorative aromatherapy massage, cranial scalp therapy, botanical body scrubs, and sanctuary rituals.",
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "cat-packages",
+      "name": "Beauty Packages",
+      "slug": "beauty-packages",
+      "description": "Curated multi-service experiences combining hair, grooming, nails, skin, and bridal preparation.",
+      "imageUrl": "/src/assets/images/salon_interior_luxury_1796483223561.jpg",
+      "sortOrder": 9,
+      "isActive": true
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-womens-haircut",
+      "categoryId": "cat-hair",
+      "name": "Women's Haircut",
+      "description": "Tailored consultation, clarifying wash, precision cut, and signature blowout.",
+      "priceUsd": 85,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-mens-haircut",
+      "categoryId": "cat-hair",
+      "name": "Men's Haircut",
+      "description": "Bespoke scissor and clipper cut finished with rinse and matte styling.",
+      "priceUsd": 55,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james",
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-kids-haircut",
+      "categoryId": "cat-hair",
+      "name": "Kids Haircut",
+      "description": "Gentle, patient haircut designed for children aged 12 and under.",
+      "priceUsd": 35,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia",
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-hair-styling",
+      "categoryId": "cat-hair",
+      "name": "Hair Styling",
+      "description": "Red-carpet waves, sleek glass straightening, or modern textured pinning.",
+      "priceUsd": 75,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia",
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-blowout",
+      "categoryId": "cat-hair",
+      "name": "Blowout",
+      "description": "Voluminous round-brush blowout with heat-protectant silk serum.",
+      "priceUsd": 65,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-hair-wash",
+      "categoryId": "cat-hair",
+      "name": "Hair Wash",
+      "description": "Invigorating sulfate-free cleanse, conditioning mask, and relaxing scalp massage.",
+      "priceUsd": 30,
+      "durationMinutes": 25,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-hair-spa",
+      "categoryId": "cat-hair",
+      "name": "Hair Spa",
+      "description": "Steam-infused lipid reconstruction ritual for soft, hydrated strands.",
+      "priceUsd": 95,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-hair-coloring",
+      "categoryId": "cat-hair",
+      "name": "Hair Coloring",
+      "description": "Ammonia-conscious single-process root-to-tip gloss and tone.",
+      "priceUsd": 135,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-highlights",
+      "categoryId": "cat-hair",
+      "name": "Highlights",
+      "description": "Full or partial precision foils with bond-building protection and toner.",
+      "priceUsd": 185,
+      "durationMinutes": 120,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-balayage",
+      "categoryId": "cat-hair",
+      "name": "Balayage",
+      "description": "Hand-painted seamless dimension customized to your natural movement.",
+      "priceUsd": 240,
+      "durationMinutes": 150,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-root-touchup",
+      "categoryId": "cat-hair",
+      "name": "Root Touch-Up",
+      "description": "Seamless regrowth coverage blended flawlessly with your mid-lengths.",
+      "priceUsd": 95,
+      "durationMinutes": 75,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-keratin-treatment",
+      "categoryId": "cat-hair",
+      "name": "Keratin Treatment",
+      "description": "Frizz-eliminating keratin smoothing infusion lasting up to 16 weeks.",
+      "priceUsd": 290,
+      "durationMinutes": 150,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-hair-smoothening",
+      "categoryId": "cat-hair",
+      "name": "Hair Smoothening",
+      "description": "Silk-protein smoothing therapy for effortless manageability and shine.",
+      "priceUsd": 260,
+      "durationMinutes": 150,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-hair-perm",
+      "categoryId": "cat-hair",
+      "name": "Hair Perm",
+      "description": "Modern soft wave or structured curl texture with restorative aftercare.",
+      "priceUsd": 165,
+      "durationMinutes": 120,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-bridal-hairstyling",
+      "categoryId": "cat-hair",
+      "name": "Bridal Hairstyling",
+      "description": "Romantic chignons, Hollywood waves, and veil placement for wedding days.",
+      "priceUsd": 195,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella",
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-hair-extensions",
+      "categoryId": "cat-hair",
+      "name": "Hair Extensions",
+      "description": "Custom color-matched tape or weft installation with seamless blending cut.",
+      "priceUsd": 380,
+      "durationMinutes": 150,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-scalp-treatment",
+      "categoryId": "cat-hair",
+      "name": "Scalp Treatment",
+      "description": "Micro-exfoliating botanical detox to rebalance scalp microbiome and circulation.",
+      "priceUsd": 85,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia",
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-hair-repair-treatment",
+      "categoryId": "cat-hair",
+      "name": "Hair Repair Treatment",
+      "description": "Peptide bond-multiplying mask engineered for color-treated or heat-stressed hair.",
+      "priceUsd": 90,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-classic-haircut",
+      "categoryId": "cat-barber",
+      "name": "Classic Haircut",
+      "description": "Timeless tailored gentleman cut with crisp neckline finish.",
+      "priceUsd": 50,
+      "durationMinutes": 40,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-skin-fade",
+      "categoryId": "cat-barber",
+      "name": "Skin Fade",
+      "description": "Zero-gap seamless gradient fade blended into textured top styling.",
+      "priceUsd": 55,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-taper-fade",
+      "categoryId": "cat-barber",
+      "name": "Taper Fade",
+      "description": "Clean temple and nape taper preserving natural length and silhouette.",
+      "priceUsd": 52,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-beard-trim",
+      "categoryId": "cat-barber",
+      "name": "Beard Trim",
+      "description": "Precision clipper sculpting, cheek-line tidy, and hydrating beard oil.",
+      "priceUsd": 32,
+      "durationMinutes": 25,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-beard-shaping",
+      "categoryId": "cat-barber",
+      "name": "Beard Shaping",
+      "description": "Architectural beard contouring with straight-razor edge refinement and balm.",
+      "priceUsd": 42,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-hot-towel-shave",
+      "categoryId": "cat-barber",
+      "name": "Hot Towel Shave",
+      "description": "Eucalyptus steam towels, whipped sandalwood lather, and close straight-razor shave.",
+      "priceUsd": 55,
+      "durationMinutes": 40,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-razor-lineup",
+      "categoryId": "cat-barber",
+      "name": "Razor Line-Up",
+      "description": "Sharp hairline, sideburn, and beard perimeter detailing.",
+      "priceUsd": 28,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-haircut-beard-combo",
+      "categoryId": "cat-barber",
+      "name": "Haircut + Beard Combo",
+      "description": "Complete tailored haircut paired with full beard shaping and hot towel finish.",
+      "priceUsd": 80,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-mustache-styling",
+      "categoryId": "cat-barber",
+      "name": "Mustache Styling",
+      "description": "Detailed scissor trimming and natural hold wax shaping.",
+      "priceUsd": 22,
+      "durationMinutes": 15,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-barber-wash-styling",
+      "categoryId": "cat-barber",
+      "name": "Hair Wash + Styling",
+      "description": "Mint scalp cleanse, invigorating rinse, and blow-dry finish.",
+      "priceUsd": 35,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-head-shave",
+      "categoryId": "cat-barber",
+      "name": "Head Shave",
+      "description": "Soothing essential oil steam towels and smooth double-pass straight razor shave.",
+      "priceUsd": 48,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-kids-barber-cut",
+      "categoryId": "cat-barber",
+      "name": "Kids Barber Cut",
+      "description": "Clean, comfortable fade or classic cut for young gentlemen.",
+      "priceUsd": 32,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-classic-manicure",
+      "categoryId": "cat-nails",
+      "name": "Classic Manicure",
+      "description": "Nail shaping, meticulous cuticle care, warm towel, and high-gloss lacquer.",
+      "priceUsd": 40,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-classic-pedicure",
+      "categoryId": "cat-nails",
+      "name": "Classic Pedicure",
+      "description": "Mineral soak, heel exfoliation, cuticle tidy, massage, and polish.",
+      "priceUsd": 55,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-gel-manicure",
+      "categoryId": "cat-nails",
+      "name": "Gel Manicure",
+      "description": "Long-wear chip-resistant LED gel polish with nourishing cuticle oil.",
+      "priceUsd": 62,
+      "durationMinutes": 50,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-gel-pedicure",
+      "categoryId": "cat-nails",
+      "name": "Gel Pedicure",
+      "description": "Restorative foot ritual finished with high-shine cured gel color.",
+      "priceUsd": 78,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-acrylic-nails",
+      "categoryId": "cat-nails",
+      "name": "Acrylic Nails",
+      "description": "Durable custom-sculpted acrylic extensions in your choice of silhouette.",
+      "priceUsd": 95,
+      "durationMinutes": 75,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-nail-extensions",
+      "categoryId": "cat-nails",
+      "name": "Nail Extensions",
+      "description": "Lightweight soft-gel Gel-X or hard builder gel extensions with natural apex.",
+      "priceUsd": 110,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-french-manicure",
+      "categoryId": "cat-nails",
+      "name": "French Manicure",
+      "description": "Ultra-crisp micro-French or classic tip artistry over sheer neutral builder.",
+      "priceUsd": 72,
+      "durationMinutes": 55,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-nail-art",
+      "categoryId": "cat-nails",
+      "name": "Nail Art",
+      "description": "Bespoke pearl chrome, cat-eye velvet, minimalist linework, or 3D accents.",
+      "priceUsd": 85,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-nail-repair",
+      "categoryId": "cat-nails",
+      "name": "Nail Repair",
+      "description": "Seamless silk or builder-gel structural repair for a single broken nail.",
+      "priceUsd": 20,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-spa-manicure",
+      "categoryId": "cat-nails",
+      "name": "Spa Manicure",
+      "description": "Sugar crystal exfoliation, collagen hand mask, warm paraffin, and polish.",
+      "priceUsd": 68,
+      "durationMinutes": 50,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-spa-pedicure",
+      "categoryId": "cat-nails",
+      "name": "Spa Pedicure",
+      "description": "Botanical salt soak, volcanic pumice smoothing, hot stone calf massage, and polish.",
+      "priceUsd": 92,
+      "durationMinutes": 65,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-nail-removal",
+      "categoryId": "cat-nails",
+      "name": "Nail Removal",
+      "description": "Gentle soak-off removal of gel or acrylic followed by strengthening serum.",
+      "priceUsd": 28,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-nail-polish-app",
+      "categoryId": "cat-nails",
+      "name": "Nail Polish Application",
+      "description": "Quick nail file shape and fresh breathable polish coat.",
+      "priceUsd": 25,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-luxury-hand-foot",
+      "categoryId": "cat-nails",
+      "name": "Luxury Hand and Foot Treatment",
+      "description": "Combined signature spa manicure and pedicure with shea butter ritual.",
+      "priceUsd": 145,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-eyebrow-threading",
+      "categoryId": "cat-brows",
+      "name": "Eyebrow Threading",
+      "description": "Precision organic cotton-thread mapping for clean, symmetrical arches.",
+      "priceUsd": 24,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-eyebrow-shaping",
+      "categoryId": "cat-brows",
+      "name": "Eyebrow Shaping",
+      "description": "Custom brow architecture tailored to your bone structure using wax and tweezers.",
+      "priceUsd": 30,
+      "durationMinutes": 25,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma",
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-eyebrow-tinting",
+      "categoryId": "cat-brows",
+      "name": "Eyebrow Tinting",
+      "description": "Plant-derived demi-permanent tint for fuller, more defined brows.",
+      "priceUsd": 28,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-eyebrow-lamination",
+      "categoryId": "cat-brows",
+      "name": "Eyebrow Lamination",
+      "description": "Keratin brow restructuring for feathered, lifted fullness lasting 6–8 weeks.",
+      "priceUsd": 85,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-eyelash-extensions",
+      "categoryId": "cat-brows",
+      "name": "Eyelash Extensions",
+      "description": "Custom hybrid lash mapping blending classic definition with soft volume.",
+      "priceUsd": 175,
+      "durationMinutes": 105,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-classic-lash-ext",
+      "categoryId": "cat-brows",
+      "name": "Classic Lash Extensions",
+      "description": "One-to-one featherlight silk lash application for natural mascara-like length.",
+      "priceUsd": 150,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-volume-lash-ext",
+      "categoryId": "cat-brows",
+      "name": "Volume Lash Extensions",
+      "description": "Hand-made wispy Russian volume fans for lush, editorial lash density.",
+      "priceUsd": 210,
+      "durationMinutes": 120,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-lash-lift",
+      "categoryId": "cat-brows",
+      "name": "Lash Lift",
+      "description": "Gentle root-lifting keratin curl enhancement opening the eye effortlessly.",
+      "priceUsd": 95,
+      "durationMinutes": 50,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-lash-tinting",
+      "categoryId": "cat-brows",
+      "name": "Lash Tinting",
+      "description": "Rich blue-black mineral tint intensifying natural lashes without mascara.",
+      "priceUsd": 30,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-lash-removal",
+      "categoryId": "cat-brows",
+      "name": "Lash Removal",
+      "description": "Safe cream-solvent extension removal and lash conditioning rinse.",
+      "priceUsd": 35,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-brow-styling",
+      "categoryId": "cat-brows",
+      "name": "Brow Styling",
+      "description": "Brow trim, mapping, threading, and soft gel finish.",
+      "priceUsd": 45,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma",
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-brow-lash-package",
+      "categoryId": "cat-brows",
+      "name": "Brow and Lash Package",
+      "description": "Combined Keratin Lash Lift & Tint with Brow Lamination and Shaping.",
+      "priceUsd": 165,
+      "durationMinutes": 85,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-classic-facial",
+      "categoryId": "cat-facial",
+      "name": "Classic Facial",
+      "description": "Double cleanse, enzymatic steam exfoliation, extractions, and soothing mask.",
+      "priceUsd": 110,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-deep-cleansing-facial",
+      "categoryId": "cat-facial",
+      "name": "Deep Cleansing Facial",
+      "description": "Ultrasonic pore purification, targeted extractions, and calming blue LED.",
+      "priceUsd": 125,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-hydrating-facial",
+      "categoryId": "cat-facial",
+      "name": "Hydrating Facial",
+      "description": "Hyaluronic cryo-infusion and ceramide barrier mask for dewy radiance.",
+      "priceUsd": 135,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-anti-aging-facial",
+      "categoryId": "cat-facial",
+      "name": "Anti-Aging Facial",
+      "description": "Peptide firming massage, microcurrent toning, and red LED phototherapy.",
+      "priceUsd": 165,
+      "durationMinutes": 75,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-acne-facial",
+      "categoryId": "cat-facial",
+      "name": "Acne Treatment Facial",
+      "description": "Salicylic clarification, high-frequency wand, and non-comedogenic calming care.",
+      "priceUsd": 130,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-brightening-facial",
+      "categoryId": "cat-facial",
+      "name": "Brightening Facial",
+      "description": "Vitamin C antioxidant resurfacing to illuminate dullness and uneven tone.",
+      "priceUsd": 145,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-chemical-peel",
+      "categoryId": "cat-facial",
+      "name": "Chemical Peel",
+      "description": "Controlled lactic or mandelic clinical peel tailored to skin tolerance.",
+      "priceUsd": 155,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-skin-consultation",
+      "categoryId": "cat-facial",
+      "name": "Skin Consultation",
+      "description": "In-depth dermal analysis and personalized home-care regimen blueprint.",
+      "priceUsd": 45,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-face-scrub",
+      "categoryId": "cat-facial",
+      "name": "Face Scrub",
+      "description": "Gentle bamboo and jojoba polish followed by botanical mist hydration.",
+      "priceUsd": 65,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-charcoal-mask",
+      "categoryId": "cat-facial",
+      "name": "Charcoal Mask",
+      "description": "Activated bamboo charcoal detox treatment minimizing congestion and shine.",
+      "priceUsd": 75,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-luxury-facial",
+      "categoryId": "cat-facial",
+      "name": "Luxury Facial",
+      "description": "Signature 90-minute sculpting facial with lymphatic drainage and gold peptide mask.",
+      "priceUsd": 220,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-skin-rejuvenation",
+      "categoryId": "cat-facial",
+      "name": "Skin Rejuvenation Treatment",
+      "description": "Multi-modality collagen-supporting therapy for refined texture and glow.",
+      "priceUsd": 190,
+      "durationMinutes": 75,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-party-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Party Makeup",
+      "description": "Luminous evening glamour with customized lash placement and setting mist.",
+      "priceUsd": 115,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-professional-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Professional Makeup",
+      "description": "Camera-ready polished complexion for corporate headshots and speaking events.",
+      "priceUsd": 110,
+      "durationMinutes": 50,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-bridal-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Bridal Makeup",
+      "description": "Bespoke waterproof glass-skin bridal artistry with luxury lash customization.",
+      "priceUsd": 295,
+      "durationMinutes": 120,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-engagement-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Engagement Makeup",
+      "description": "Romantic, photogenic soft-glam tailored for engagement portraits.",
+      "priceUsd": 180,
+      "durationMinutes": 75,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-photoshoot-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Photoshoot Makeup",
+      "description": "High-definition editorial complexion balanced for studio flash and daylight.",
+      "priceUsd": 165,
+      "durationMinutes": 75,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-natural-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Natural Makeup",
+      "description": "Weightless \"your skin but elevated\" finish with sheer cheek and brow definition.",
+      "priceUsd": 95,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-hair-makeup-pkg",
+      "categoryId": "cat-makeup",
+      "name": "Hairstyling + Makeup Package",
+      "description": "Coordinated editorial hair styling and full makeup application.",
+      "priceUsd": 225,
+      "durationMinutes": 110,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella",
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-event-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Event Makeup",
+      "description": "Long-wear gala or red-carpet look designed for effortless transitions.",
+      "priceUsd": 130,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-bridesmaid-makeup",
+      "categoryId": "cat-makeup",
+      "name": "Bridesmaid Makeup",
+      "description": "Cohesive, radiant bridal-party glam complementing the wedding palette.",
+      "priceUsd": 135,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-bridal-trial",
+      "categoryId": "cat-makeup",
+      "name": "Bridal Trial Session",
+      "description": "Collaborative preview session testing shades, lashes, and veil harmony.",
+      "priceUsd": 160,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella"
+      ]
+    },
+    {
+      "id": "srv-full-face-wax",
+      "categoryId": "cat-waxing",
+      "name": "Full Face Waxing",
+      "description": "Gentle chamomile hard-waxing across brows, lip, chin, and cheeks.",
+      "priceUsd": 55,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-eyebrow-wax",
+      "categoryId": "cat-waxing",
+      "name": "Eyebrow Waxing",
+      "description": "Clean warm-wax brow shaping finished with cooling aloe gel.",
+      "priceUsd": 24,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-upper-lip-wax",
+      "categoryId": "cat-waxing",
+      "name": "Upper Lip Waxing",
+      "description": "Quick, gentle low-heat wax for sensitive facial skin.",
+      "priceUsd": 18,
+      "durationMinutes": 15,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-full-arms-wax",
+      "categoryId": "cat-waxing",
+      "name": "Full Arms Waxing",
+      "description": "Smooth removal from shoulders to wrists with botanical post-wax oil.",
+      "priceUsd": 48,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-half-arms-wax",
+      "categoryId": "cat-waxing",
+      "name": "Half Arms Waxing",
+      "description": "Forearm or upper arm gentle wax finish.",
+      "priceUsd": 32,
+      "durationMinutes": 25,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-full-legs-wax",
+      "categoryId": "cat-waxing",
+      "name": "Full Legs Waxing",
+      "description": "Complete silky leg wax from ankles to upper thighs.",
+      "priceUsd": 78,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-half-legs-wax",
+      "categoryId": "cat-waxing",
+      "name": "Half Legs Waxing",
+      "description": "Lower or upper leg wax with soothing lavender lotion.",
+      "priceUsd": 45,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-underarm-wax",
+      "categoryId": "cat-waxing",
+      "name": "Underarm Waxing",
+      "description": "Quick, clean hard-wax application minimizing skin irritation.",
+      "priceUsd": 26,
+      "durationMinutes": 20,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-full-body-wax",
+      "categoryId": "cat-waxing",
+      "name": "Full Body Waxing",
+      "description": "Comprehensive full-body hair removal ritual in a private suite.",
+      "priceUsd": 210,
+      "durationMinutes": 110,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-full-face-thread",
+      "categoryId": "cat-waxing",
+      "name": "Full Face Threading",
+      "description": "Chemical-free precision threading ideal for retinoid or sensitive skin.",
+      "priceUsd": 52,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-bikini-wax",
+      "categoryId": "cat-waxing",
+      "name": "Bikini Waxing",
+      "description": "Classic bikini line tidy using flexible azulene hard wax.",
+      "priceUsd": 48,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-brazilian-wax",
+      "categoryId": "cat-waxing",
+      "name": "Brazilian Waxing",
+      "description": "Hygienic, comfort-focused Brazilian wax in a private sanctuary room.",
+      "priceUsd": 75,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-head-massage",
+      "categoryId": "cat-spa",
+      "name": "Head Massage",
+      "description": "Warm rosemary-oil cranial acupressure releasing neck and temple tension.",
+      "priceUsd": 48,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma",
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-relaxing-massage",
+      "categoryId": "cat-spa",
+      "name": "Relaxing Massage",
+      "description": "Flowing Swedish-inspired full-body massage for deep nervous system rest.",
+      "priceUsd": 115,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-aromatherapy-massage",
+      "categoryId": "cat-spa",
+      "name": "Aromatherapy Massage",
+      "description": "Custom essential oil blend paired with slow rhythmic bodywork.",
+      "priceUsd": 135,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-spa-scalp-treatment",
+      "categoryId": "cat-spa",
+      "name": "Scalp Treatment",
+      "description": "Japanese head-spa inspired mist, brushing, and circulation ritual.",
+      "priceUsd": 88,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma",
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-body-scrub",
+      "categoryId": "cat-spa",
+      "name": "Body Scrub",
+      "description": "Himalayan mineral salt and sweet almond polish for luminous skin.",
+      "priceUsd": 95,
+      "durationMinutes": 45,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-body-spa",
+      "categoryId": "cat-spa",
+      "name": "Body Spa",
+      "description": "Exfoliating body polish, warm botanical wrap, and hydrating massage.",
+      "priceUsd": 175,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-relaxation-pkg",
+      "categoryId": "cat-spa",
+      "name": "Relaxation Package",
+      "description": "Aromatherapy massage, warm scalp ritual, and soothing foot reflexology.",
+      "priceUsd": 215,
+      "durationMinutes": 105,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-back-massage",
+      "categoryId": "cat-spa",
+      "name": "Back Massage",
+      "description": "Focused upper-back, shoulder, and lumbar tension relief.",
+      "priceUsd": 68,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-foot-massage",
+      "categoryId": "cat-spa",
+      "name": "Foot Massage",
+      "description": "Warm stone reflexology massage restoring tired arches and calves.",
+      "priceUsd": 55,
+      "durationMinutes": 30,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma",
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-luxury-spa-exp",
+      "categoryId": "cat-spa",
+      "name": "Luxury Spa Experience",
+      "description": "Full-sanctuary ritual combining body scrub, luxury facial, and massage.",
+      "priceUsd": 295,
+      "durationMinutes": 150,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-pkg-haircut-styling",
+      "categoryId": "cat-packages",
+      "name": "Haircut + Styling Package",
+      "description": "Precision haircut paired with deep conditioning mask and signature blowout.",
+      "priceUsd": 135,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-pkg-haircut-beard",
+      "categoryId": "cat-packages",
+      "name": "Haircut + Beard Combo",
+      "description": "Bespoke fade or classic cut with sculpted beard and hot towel finish.",
+      "priceUsd": 82,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james"
+      ]
+    },
+    {
+      "id": "srv-pkg-mani-pedi",
+      "categoryId": "cat-packages",
+      "name": "Manicure + Pedicure Package",
+      "description": "Signature gel or classic manicure paired with restorative spa pedicure.",
+      "priceUsd": 115,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-pkg-hairspa-haircut",
+      "categoryId": "cat-packages",
+      "name": "Hair Spa + Haircut Package",
+      "description": "Steam lipid hair spa ritual followed by a precision cut and smooth finish.",
+      "priceUsd": 155,
+      "durationMinutes": 105,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-olivia"
+      ]
+    },
+    {
+      "id": "srv-pkg-bridal-beauty",
+      "categoryId": "cat-packages",
+      "name": "Bridal Beauty Package",
+      "description": "Bridal makeup, bridal hairstyling, gel manicure, and brow refinement.",
+      "priceUsd": 540,
+      "durationMinutes": 210,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": true,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella",
+        "staff-olivia",
+        "staff-sophia"
+      ]
+    },
+    {
+      "id": "srv-pkg-complete-grooming",
+      "categoryId": "cat-packages",
+      "name": "Complete Grooming Package",
+      "description": "Tailored haircut, hot towel shave, purifying facial express, and scalp massage.",
+      "priceUsd": 145,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-james",
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-pkg-facial-skincare",
+      "categoryId": "cat-packages",
+      "name": "Facial + Skincare Package",
+      "description": "Hydrating clinical facial, eye contour treatment, and skin regimen plan.",
+      "priceUsd": 210,
+      "durationMinutes": 105,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-emma"
+      ]
+    },
+    {
+      "id": "srv-pkg-special-occasion",
+      "categoryId": "cat-packages",
+      "name": "Special Occasion Package",
+      "description": "Event makeup, luxury blowout styling, and classic gel manicure.",
+      "priceUsd": 275,
+      "durationMinutes": 135,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isPopular": false,
+      "isActive": true,
+      "isSamplePricing": true,
+      "staffIds": [
+        "staff-isabella",
+        "staff-sophia"
+      ]
+    }
+  ],
+  "staff": [
+    {
+      "id": "staff-olivia",
+      "name": "Olivia Bennett",
+      "role": "Senior Hair Stylist",
+      "bio": "With over a decade crafting effortless, lived-in dimension and precision dry cuts, Olivia leads our color and styling floor.",
+      "specialization": "Balayage, Precision Cutting & Keratin Rituals",
+      "experienceYears": 11,
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "categoryIds": [
+        "cat-hair",
+        "cat-packages"
+      ],
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "isActive": true
+    },
+    {
+      "id": "staff-sophia",
+      "name": "Sophia Martinez",
+      "role": "Nail Artist",
+      "bio": "Renowned for ultra-clean Russian cuticle detailing, architectural builder gel overlays, and minimalist editorial nail art.",
+      "specialization": "Gel Extensions, Pearl Glaze & Spa Pedicures",
+      "experienceYears": 8,
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "categoryIds": [
+        "cat-nails",
+        "cat-packages"
+      ],
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "isActive": true
+    },
+    {
+      "id": "staff-emma",
+      "name": "Emma Wilson",
+      "role": "Beauty & Lash Specialist",
+      "bio": "Licensed dermal esthetician and lash architect specializing in customized lash mapping, brow lamination, and clinical facials.",
+      "specialization": "Lash Extensions, Brows, Skincare & Spa Rituals",
+      "experienceYears": 9,
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "categoryIds": [
+        "cat-brows",
+        "cat-facial",
+        "cat-waxing",
+        "cat-spa",
+        "cat-packages"
+      ],
+      "workingDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "isActive": true
+    },
+    {
+      "id": "staff-james",
+      "name": "James Anderson",
+      "role": "Master Barber",
+      "bio": "Trained in London and New York, James pairs classic scissor-over-comb tailoring with crisp skin fades and traditional hot towel shaves.",
+      "specialization": "Skin Fades, Beard Sculpting & Hot Towel Shaves",
+      "experienceYears": 12,
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "categoryIds": [
+        "cat-barber",
+        "cat-hair",
+        "cat-packages"
+      ],
+      "workingDays": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "isActive": true
+    },
+    {
+      "id": "staff-isabella",
+      "name": "Isabella Taylor",
+      "role": "Makeup Artist",
+      "bio": "Editorial and bridal makeup director celebrated for weightless luminous skin, sculpted soft-glam, and timeless bridal hairstyling.",
+      "specialization": "Bridal Couture, Editorial & Event Makeup",
+      "experienceYears": 10,
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "categoryIds": [
+        "cat-makeup",
+        "cat-hair",
+        "cat-brows",
+        "cat-packages"
+      ],
+      "workingDays": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "isActive": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk-seed-1",
+      "bookingRef": "DN-2041",
+      "serviceId": "srv-balayage",
+      "serviceName": "Balayage",
+      "categoryId": "cat-hair",
+      "categoryName": "Hair Services",
+      "staffId": "staff-olivia",
+      "staffName": "Olivia Bennett",
+      "date": "2026-12-07",
+      "timeSlot": "11:00",
+      "durationMinutes": 150,
+      "priceUsd": 240,
+      "customerName": "Victoria Sterling (Sample Booking)",
+      "customerEmail": "victoria.sample@example.com",
+      "customerPhone": "+1 (555) 201-4400",
+      "specialRequests": "Warm caramel tones for autumn.",
+      "conceptSource": "concept-a",
+      "status": "confirmed",
+      "createdAt": "2026-12-05T15:14:50.954Z"
+    },
+    {
+      "id": "bk-seed-2",
+      "bookingRef": "DN-2042",
+      "serviceId": "srv-haircut-beard-combo",
+      "serviceName": "Haircut + Beard Combo",
+      "categoryId": "cat-barber",
+      "categoryName": "Barber and Grooming",
+      "staffId": "staff-james",
+      "staffName": "James Anderson",
+      "date": "2026-12-08",
+      "timeSlot": "15:00",
+      "durationMinutes": 60,
+      "priceUsd": 80,
+      "customerName": "Daniel Mercer (Sample Booking)",
+      "customerEmail": "daniel.sample@example.com",
+      "customerPhone": "+1 (555) 390-1820",
+      "conceptSource": "concept-b",
+      "status": "pending",
+      "createdAt": "2026-12-05T15:14:50.954Z"
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-hair-beard",
+      "title": "Haircut + Beard Combo",
+      "badge": "Grooming Signature",
+      "description": "Precision skin fade or classic scissor cut paired with beard sculpting and hot eucalyptus towel.",
+      "includedServices": [
+        "Classic or Fade Haircut",
+        "Beard Shaping",
+        "Hot Towel Finish"
+      ],
+      "durationMinutes": 60,
+      "priceUsd": 80,
+      "regularPriceUsd": 97,
+      "validityText": "Available Tue–Sun · Sample Offer",
+      "linkedServiceId": "srv-haircut-beard-combo",
+      "isActive": true
+    },
+    {
+      "id": "offer-mani-pedi",
+      "title": "Manicure + Pedicure Duo",
+      "badge": "Nail Atelier",
+      "description": "Coordinated cuticle care, hydrating mineral soak, and high-gloss gel or classic polish.",
+      "includedServices": [
+        "Gel or Classic Manicure",
+        "Spa Pedicure",
+        "Cuticle Serum"
+      ],
+      "durationMinutes": 90,
+      "priceUsd": 115,
+      "regularPriceUsd": 140,
+      "validityText": "Valid All Week · Sample Offer",
+      "linkedServiceId": "srv-pkg-mani-pedi",
+      "isActive": true
+    },
+    {
+      "id": "offer-hairspa-cut",
+      "title": "Hair Spa + Haircut",
+      "badge": "Restorative Hair",
+      "description": "Deep steam lipid restoration ritual followed by a customized cut and signature blowout.",
+      "includedServices": [
+        "Hair Spa Steam Ritual",
+        "Women's Haircut",
+        "Signature Blowout"
+      ],
+      "durationMinutes": 105,
+      "priceUsd": 155,
+      "regularPriceUsd": 180,
+      "validityText": "Seasonal Privilege · Sample Offer",
+      "linkedServiceId": "srv-pkg-hairspa-haircut",
+      "isActive": true
+    },
+    {
+      "id": "offer-bridal",
+      "title": "Bridal Beauty Package",
+      "badge": "Bridal Suite",
+      "description": "Complete wedding-morning artistry uniting luminous bridal makeup, updo styling, and pearl nails.",
+      "includedServices": [
+        "Bridal Makeup",
+        "Bridal Hairstyling",
+        "Gel Manicure",
+        "Brow Styling"
+      ],
+      "durationMinutes": 210,
+      "priceUsd": 540,
+      "regularPriceUsd": 622,
+      "validityText": "Advance Reservation · Sample Offer",
+      "linkedServiceId": "srv-pkg-bridal-beauty",
+      "isActive": true
+    },
+    {
+      "id": "offer-grooming",
+      "title": "Complete Grooming Package",
+      "badge": "Executive Lounge",
+      "description": "Head-to-toe executive reset combining haircut, straight-razor shave, and express charcoal facial.",
+      "includedServices": [
+        "Classic Haircut",
+        "Hot Towel Shave",
+        "Charcoal Mask",
+        "Head Massage"
+      ],
+      "durationMinutes": 90,
+      "priceUsd": 145,
+      "regularPriceUsd": 178,
+      "validityText": "Valid All Week · Sample Offer",
+      "linkedServiceId": "srv-pkg-complete-grooming",
+      "isActive": true
+    },
+    {
+      "id": "offer-seasonal",
+      "title": "Seasonal Glow Trio",
+      "badge": "Seasonal Offer",
+      "description": "Refresh for the season with a Hydrating Facial, Keratin Lash Lift, and Signature Blowout.",
+      "includedServices": [
+        "Hydrating Facial",
+        "Lash Lift",
+        "Signature Blowout"
+      ],
+      "durationMinutes": 155,
+      "priceUsd": 245,
+      "regularPriceUsd": 295,
+      "validityText": "Limited Seasonal Window · Sample Offer",
+      "linkedServiceId": "srv-hydrating-facial",
+      "isActive": true
+    },
+    {
+      "id": "offer-first-visit",
+      "title": "First Visit Discovery",
+      "badge": "New Guest Welcome",
+      "description": "Introductory signature haircut and complimentary scalp wellness diagnostic for first-time guests.",
+      "includedServices": [
+        "Women's or Men's Cut",
+        "Scalp Analysis",
+        "Signature Blowout"
+      ],
+      "durationMinutes": 75,
+      "priceUsd": 78,
+      "regularPriceUsd": 95,
+      "validityText": "First Appointment Only · Sample Offer",
+      "linkedServiceId": "srv-womens-haircut",
+      "isActive": true
+    },
+    {
+      "id": "offer-loyalty",
+      "title": "Loyalty Quarterly Pass",
+      "badge": "Loyalty Package",
+      "description": "Four signature blowouts or classic grooming sessions curated for effortless monthly upkeep.",
+      "includedServices": [
+        "4x Signature Blowout or Classic Cut",
+        "Priority Time Slots"
+      ],
+      "durationMinutes": 180,
+      "priceUsd": 220,
+      "regularPriceUsd": 260,
+      "validityText": "90-Day Validity · Sample Offer",
+      "linkedServiceId": "srv-blowout",
+      "isActive": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Dimensional Honey Balayage",
+      "category": "Balayage & Coloring",
+      "caption": "Hand-painted caramel ribbons finished with a glossy peptide glaze (Illustrative sample).",
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "beforeImageUrl": "/src/assets/images/salon_interior_luxury_1796483223561.jpg",
+      "isBeforeAfter": true,
+      "isIllustrativeDemo": true,
+      "isActive": true
+    },
+    {
+      "id": "gal-2",
+      "title": "Pearl Chrome Almond Nails",
+      "category": "Nail Art",
+      "caption": "Structured builder-gel almond extensions sealed with glazed pearl chrome (Illustrative sample).",
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isIllustrativeDemo": true,
+      "isActive": true
+    },
+    {
+      "id": "gal-3",
+      "title": "Glass-Skin Bridal Artistry",
+      "category": "Bridal & Makeup",
+      "caption": "Luminous wedding complexion paired with a soft textured chignon (Illustrative sample).",
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isIllustrativeDemo": true,
+      "isActive": true
+    },
+    {
+      "id": "gal-4",
+      "title": "Private Facial Sanctuary",
+      "category": "Facial Treatments",
+      "caption": "Warm organic linen suite equipped for lymphatic sculpting facials (Illustrative sample).",
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isIllustrativeDemo": true,
+      "isActive": true
+    },
+    {
+      "id": "gal-5",
+      "title": "Bespoke Barber & Beard Craft",
+      "category": "Men's & Barber",
+      "caption": "Tailored taper fade and straight-razor beard contouring (Illustrative sample).",
+      "imageUrl": "/src/assets/images/barber_grooming_lounge_1796483225636.jpg",
+      "isIllustrativeDemo": true,
+      "isActive": true
+    },
+    {
+      "id": "gal-6",
+      "title": "Travertine Arch Salon Floor",
+      "category": "Salon Interior",
+      "caption": "Sunlit architectural styling stations with illuminated brass mirrors (Illustrative sample).",
+      "imageUrl": "/src/assets/images/salon_interior_luxury_1796483223561.jpg",
+      "isIllustrativeDemo": true,
+      "isActive": true
+    },
+    {
+      "id": "gal-7",
+      "title": "Silk Blowout & Hair Transformation",
+      "category": "Hair Transformations",
+      "caption": "Bouncy layered shaping with luminous golden undertones (Illustrative sample).",
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isIllustrativeDemo": true,
+      "isActive": true
+    },
+    {
+      "id": "gal-8",
+      "title": "Editorial Lash & Brow Lift",
+      "category": "Lashes & Brows",
+      "caption": "Feathered brow lamination paired with soft cashmere lash volume (Illustrative sample).",
+      "imageUrl": "/src/assets/images/bridal_makeup_artistry_1796483225463.jpg",
+      "isIllustrativeDemo": true,
+      "isActive": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "customerName": "Claire H. (Illustrative Demo)",
+      "serviceReceived": "Balayage & Signature Blowout",
+      "rating": 5,
+      "comment": "Sample testimonial illustrating the editorial review carousel: the consultation felt unhurried, the blend grew out seamlessly, and booking online took less than a minute.",
+      "reviewDate": "2026-10-18",
+      "isIllustrativeDemo": true,
+      "isApproved": true
+    },
+    {
+      "id": "rev-2",
+      "customerName": "Marcus V. (Illustrative Demo)",
+      "serviceReceived": "Haircut + Beard Combo",
+      "rating": 5,
+      "comment": "Sample testimonial: crisp skin fade, attentive hot towel shave, and transparent pricing shown right during online reservation.",
+      "reviewDate": "2026-11-02",
+      "isIllustrativeDemo": true,
+      "isApproved": true
+    },
+    {
+      "id": "rev-3",
+      "customerName": "Elena R. (Illustrative Demo)",
+      "serviceReceived": "Bridal Beauty Package",
+      "rating": 5,
+      "comment": "Sample testimonial: the trial session and wedding-day timeline made getting ready calm and effortless for our entire bridal party.",
+      "reviewDate": "2026-11-14",
+      "isIllustrativeDemo": true,
+      "isApproved": true
+    },
+    {
+      "id": "rev-4",
+      "customerName": "Nadia K. (Illustrative Demo)",
+      "serviceReceived": "Luxury Facial & Pearl Gel Manicure",
+      "rating": 5,
+      "comment": "Sample testimonial: serene treatment rooms, spotless tools, and radiant skin all week afterward.",
+      "reviewDate": "2026-11-26",
+      "isIllustrativeDemo": true,
+      "isApproved": true
+    }
+  ],
+  "memberships": [
+    {
+      "id": "mem-essential",
+      "name": "Atelier Essential",
+      "billingCycle": "Monthly",
+      "priceUsd": 95,
+      "benefits": [
+        "1 Signature Blowout or Classic Barber Cut monthly (Demo)",
+        "10% privilege on additional hair & nail services",
+        "1x Loyalty Point per dollar spent"
+      ],
+      "discountPercent": 10,
+      "pointsMultiplier": "1x Points",
+      "isDemoPreview": true,
+      "isActive": true
+    },
+    {
+      "id": "mem-signature",
+      "name": "Signature Glow",
+      "billingCycle": "Monthly",
+      "priceUsd": 185,
+      "benefits": [
+        "1 Hydrating Facial or Gel Mani-Pedi monthly (Demo)",
+        "15% privilege on color, lashes & retail care",
+        "Priority weekend booking & 2x Loyalty Points"
+      ],
+      "discountPercent": 15,
+      "pointsMultiplier": "2x Points",
+      "isDemoPreview": true,
+      "isActive": true
+    },
+    {
+      "id": "mem-private",
+      "name": "Private Reserve Annual",
+      "billingCycle": "Annual",
+      "priceUsd": 1950,
+      "benefits": [
+        "12 Curated Rituals across Hair, Spa, or Nails (Demo)",
+        "20% privilege on bridal & seasonal packages",
+        "Complimentary birthday treatment & 3x Points"
+      ],
+      "discountPercent": 20,
+      "pointsMultiplier": "3x Points",
+      "isDemoPreview": true,
+      "isActive": true
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-1",
+      "name": "Quiet Lounge Waiting Area",
+      "description": "Plush seating with herbal infusions while your stylist prepares.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-2",
+      "name": "Architectural Styling Stations",
+      "description": "Full-length illuminated mirrors and ergonomic chairs.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-3",
+      "name": "Private Treatment Suites",
+      "description": "Acoustic-isolated rooms for facials, waxing, and bridal prep.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-4",
+      "name": "Hospital-Grade Sterilization",
+      "description": "Autoclave and single-use hygiene protocols between every guest.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-5",
+      "name": "Climate-Controlled Interiors",
+      "description": "Filtered fresh-air circulation and comfortable temperature.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-6",
+      "name": "Complimentary High-Speed Wi-Fi",
+      "description": "Guest wireless network available across all suites.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-7",
+      "name": "Artisanal Refreshments",
+      "description": "Sparkling mineral water, espresso, and botanical teas.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-8",
+      "name": "Accessible Ground Entry",
+      "description": "Step-free access and wide suite clearances (Configurable).",
+      "isOffered": true
+    },
+    {
+      "id": "fac-9",
+      "name": "24/7 Online Appointment Booking",
+      "description": "Real-time slot verification and instant booking reference.",
+      "isOffered": true
+    },
+    {
+      "id": "fac-10",
+      "name": "Dedicated Parking Guidance",
+      "description": "Configurable valet or street parking info upon confirmation.",
+      "isOffered": false
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Botanical Bond Repair Elixir",
+      "category": "Hair Care",
+      "brandLabel": "Sample Studio Formulation",
+      "description": "Weightless camellia and peptide oil sealing split ends and UV protection.",
+      "imageUrl": "/src/assets/images/hair_balayage_editorial_1796483223707.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-2",
+      "name": "Ceramide Barrier Glow Drops",
+      "category": "Skin Care",
+      "brandLabel": "Sample Apothecary Line",
+      "description": "Bio-fermented hyaluronic and niacinamide serum used in our hydrating facials.",
+      "imageUrl": "/src/assets/images/spa_facial_sanctuary_1796483224706.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-3",
+      "name": "Pearl Cuticle & Keratin Balm",
+      "category": "Nail Care",
+      "brandLabel": "Sample Nail Atelier",
+      "description": "Cold-pressed jojoba and vitamin E treatment nourishing nails between gel sets.",
+      "imageUrl": "/src/assets/images/nail_artistry_studio_1796483224289.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-4",
+      "name": "Silk Thermal Velvet Mist",
+      "category": "Styling",
+      "brandLabel": "Sample Styling Collection",
+      "description": "Humidity-shielding thermal protectant for mirror-gloss blowouts.",
+      "imageUrl": "/src/assets/images/salon_interior_luxury_1796483223561.jpg",
+      "isActive": true
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "How do I book an appointment?",
+      "answer": "Click any Book Appointment button, choose your category and service, pick your preferred specialist or Any Available Professional, select an open date and time slot, and confirm your details to receive a booking reference.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "faq-2",
+      "question": "Can I choose my stylist?",
+      "answer": "Yes. Every service step lets you pick a specific specialist qualified for that treatment or choose Any Available Professional for the earliest opening.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "faq-3",
+      "question": "Can I reschedule my booking?",
+      "answer": "Yes. Open the Manage Booking tab inside the booking drawer using your booking reference code and email address to reschedule to a new open slot or cancel.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "faq-4",
+      "question": "What payment methods are accepted?",
+      "answer": "Salon owners can configure accepted methods (card, contactless tap, cash, or online deposit) in their live setup. This demonstration booking flow reserves appointments without charging a card.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "faq-5",
+      "question": "Do you accept walk-ins?",
+      "answer": "Walk-in guests are warmly welcomed whenever a specialist has an unreserved window, though advance online booking is recommended for color, facials, and weekend slots.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "faq-6",
+      "question": "What is your cancellation policy?",
+      "answer": "Please notify us or reschedule online at least 24 hours before your reserved time so another guest may take the appointment.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "faq-7",
+      "question": "How early should I arrive?",
+      "answer": "Arriving 10 minutes prior allows time to enjoy a refreshment and complete a brief hair, nail, or skin consultation.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "faq-8",
+      "question": "Do you offer bridal packages?",
+      "answer": "Yes, we offer dedicated Bridal Trial Sessions, Bridal Makeup, Bridal Hairstyling, and full Bridal Beauty Packages customizable for your wedding party.",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "faq-9",
+      "question": "Are consultations available?",
+      "answer": "Yes—both Skin Consultations and complimentary color/extension consultations can be scheduled directly through our service catalog.",
+      "sortOrder": 9,
+      "isActive": true
+    },
+    {
+      "id": "faq-10",
+      "question": "Do you offer services for children?",
+      "answer": "Yes, we offer both Kids Haircut under Hair Services and Kids Barber Cut under Barber and Grooming.",
+      "sortOrder": 10,
+      "isActive": true
+    }
+  ],
+  "inquiries": [],
+  "admins": [
+    {
+      "id": "admin-1",
+      "email": "admin@diginestsalon.demo",
+      "name": "Salon Director",
+      "role": "admin",
+      "passwordSalt": "5a38f753e68053ecf5ed896d0af54d91",
+      "passwordHash": "bb8edc6d50e432bd53425d6c9b30a287e462fa0706807e09750513456aba07da5665639a4822d57df1c4af4d50ff8bd159901313aece42407edc4dc986246c86"
+    }
+  ]
+}

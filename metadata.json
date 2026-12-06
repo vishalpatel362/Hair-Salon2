@@ -1,0 +1,6 @@
+{
+  "name": "DigiNest 3D Salon Showcase — Luxe Studio & Aura Beauty House",
+  "description": "Two interactive 3D salon website experiences (Apple-inspired luxury and futuristic creative cosmos) sharing a unified booking engine, service catalog, and admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

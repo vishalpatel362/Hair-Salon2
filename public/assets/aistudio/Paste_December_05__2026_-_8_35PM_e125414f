@@ -1,0 +1,1162 @@
+# MASTER PROMPT V2: BUILD TWO WORLD-CLASS 3D INTERACTIVE SALON WEBSITES
+
+## ROLE
+
+Act as a world-class creative director, award-winning UI/UX designer, senior React developer, Three.js/WebGL specialist, Supabase architect, animation engineer and conversion optimization expert.
+
+Your task is to upgrade my EXISTING salon website project into TWO visually different, premium, immersive, interactive 3D salon website experiences.
+
+These are two website samples that DigiNest will present to international salon owners in the USA, Canada, UK and Australia.
+
+Both websites must offer the SAME complete salon services, features, facilities, booking functionality, customer experience and backend capabilities, but their visual identity, layouts, 3D experiences, animations and overall design direction must be completely different.
+
+Do not create two copies with slightly changed colors. They must feel like two different world-class creative agencies designed them.
+
+---
+
+# 1. CRITICAL EXISTING PROJECT INSTRUCTIONS
+
+**READ THIS SECTION BEFORE CHANGING ANY CODE.**
+
+This is an EXISTING working project. It already has:
+
+- Supabase database integration.
+- Existing Supabase project URL and API configuration.
+- Existing database tables and relationships.
+- Existing admin login/authentication functionality.
+- Existing admin dashboard and management functionality.
+- Existing application structure and working features.
+
+### ABSOLUTE REQUIREMENT: PRESERVE THE EXISTING BACKEND
+
+Do not remove, disconnect, replace, reset, recreate or break any existing backend functionality.
+
+You MUST:
+
+1. Inspect the complete existing project structure before making changes.
+2. Identify the current Supabase client configuration.
+3. Identify all existing database tables, relationships, queries and database operations.
+4. Identify existing authentication and admin login implementation.
+5. Identify existing protected routes and authorization rules.
+6. Identify existing admin dashboard functionality.
+7. Identify existing booking and service management workflows.
+8. Understand how the frontend currently communicates with Supabase.
+
+Then upgrade the project while preserving the existing architecture wherever possible.
+
+### Supabase Preservation Rules
+
+- Continue using the existing Supabase project.
+- Continue using existing environment variables.
+- Continue using the existing Supabase client.
+- Continue using existing database tables and relationships.
+- Continue using the existing authentication system.
+- Do not create a new Supabase project.
+- Do not replace existing database schemas.
+- Do not delete existing records.
+- Do not reset the database.
+- Do not change existing table names or columns unless absolutely necessary.
+- Never expose Supabase service_role keys or secret credentials in frontend code.
+- Preserve existing Row Level Security (RLS) policies.
+- Never weaken existing security policies to make a feature work.
+- Preserve existing admin authorization and role checks.
+
+If a new feature needs additional database fields, first inspect whether existing fields can support it. If a schema change is genuinely necessary, explain the migration and preserve backward compatibility.
+
+### Admin Login Must Remain Fully Functional
+
+The existing admin login must work exactly as before.
+
+Preserve:
+
+- Admin login page.
+- Admin authentication.
+- Admin logout.
+- Protected admin routes.
+- Existing user roles and permissions.
+- Existing dashboard.
+- Existing admin data access.
+- Existing session handling.
+
+The visual design of the admin dashboard can be improved, but its underlying functionality and Supabase integration must remain intact.
+
+### Existing Functionality Must Never Be Replaced With Fake Functionality
+
+Do not replace working database operations with:
+- Static JSON data.
+- Hardcoded demo records.
+- Local storage as a replacement for Supabase.
+- Fake login screens.
+- Simulated booking confirmations.
+- Mock admin dashboards.
+
+If something is already connected to Supabase, keep it connected.
+
+Before completion, test existing admin login and database operations.
+
+---
+
+# 2. TWO DIFFERENT WEBSITE CONCEPTS
+
+Build two separate design experiences with identical functionality.
+
+Both must use the same business information, services, service categories, booking flow, staff data structure, offers, gallery capabilities, reviews, contact information and Supabase backend.
+
+## CONCEPT A: LUXE STUDIO – APPLE-INSPIRED IMMERSIVE LUXURY
+
+Design direction:
+
+A futuristic, elegant, minimalist and cinematic salon website.
+
+Primary inspiration:
+https://www.apple.com/
+
+Study Apple's:
+- Cinematic full-screen product presentations.
+- Scroll-driven storytelling.
+- Smooth transitions.
+- Premium typography.
+- Large visual compositions.
+- Layered depth.
+- Refined micro-interactions.
+- Minimal navigation.
+- Interactive product showcases.
+
+Create an original salon experience, not an Apple clone.
+
+### Visual Identity
+
+- Warm ivory.
+- Champagne gold.
+- Deep charcoal.
+- Soft beige.
+- Premium white space.
+- Elegant serif headings.
+- Clean modern sans-serif body typography.
+
+### Hero Experience
+
+Create a cinematic full-screen 3D salon environment.
+
+The visitor should see a beautiful, luxurious salon interior with realistic lighting, premium furniture, mirrors, styling stations and sophisticated materials.
+
+Include:
+- Interactive 3D camera movement.
+- Subtle mouse-follow parallax.
+- Scroll-based camera movement.
+- Floating headline typography.
+- Premium lighting and shadows.
+- Animated decorative elements.
+- Smooth transition into the next section.
+
+Hero headline:
+
+"Beauty, Reimagined."
+
+Supporting text:
+
+"Discover a world of personalized beauty, exceptional styling and unforgettable experiences."
+
+CTA:
+- Explore Our Services
+- Book Your Experience
+
+The hero should feel like a premium product launch.
+
+### Scroll Storytelling
+
+Use cinematic scroll-driven transitions.
+
+Examples:
+- Camera slowly moves through the salon.
+- Salon interior transitions into service photography.
+- Service categories appear as elegant floating panels.
+- A 3D beauty-inspired object or sculpture introduces a section.
+- Images reveal themselves through depth and motion.
+- Typography transitions smoothly as the visitor scrolls.
+
+Use GSAP ScrollTrigger where appropriate.
+
+---
+
+## CONCEPT B: AURA BEAUTY HOUSE – FUTURISTIC CREATIVE 3D EXPERIENCE
+
+This concept must look dramatically different from Concept A.
+
+Design direction:
+
+A bold, artistic, immersive, modern and interactive digital beauty world.
+
+Use a distinctive visual language inspired by award-winning creative 3D websites and interactive digital experiences.
+
+References worth studying:
+- Bruno Simon: https://bruno-simon.com/
+- Igloo Inc: https://igloo.inc/
+- Lusion: https://lusion.co/
+- Awwwards: https://www.awwwards.com/
+- Three.js: https://threejs.org/
+
+Do not copy their websites. Study the interaction techniques, creative layouts, transitions and 3D storytelling.
+
+### Visual Identity
+
+- Rich plum or deep burgundy.
+- Soft lavender.
+- Pearl white.
+- Rose pink.
+- Dark violet.
+- Premium gradients.
+- Large experimental typography.
+- Modern editorial layouts.
+
+### Hero Experience
+
+Create a visually striking interactive 3D beauty environment.
+
+Possible elements:
+- Floating 3D beauty objects.
+- Abstract glass and liquid shapes.
+- Animated metallic elements.
+- Interactive particles.
+- Floating service cards.
+- Dynamic lighting.
+- Depth-based transitions.
+- Cursor-reactive 3D elements.
+
+Hero headline:
+
+"Your Beauty. Your Universe."
+
+Supporting text:
+
+"Step into a creative beauty experience where personal style meets professional artistry."
+
+CTA:
+- Discover Your Style
+- Book an Appointment
+
+Create a unique visual experience that immediately looks different from Concept A.
+
+### Interactive Experiences
+
+- 3D elements respond smoothly to mouse movement.
+- Scroll reveals new scenes and visual layers.
+- Service categories have animated transitions.
+- Interactive gallery with premium image reveals.
+- Floating navigation or creative section transitions.
+- Smooth animated booking experience.
+
+Do not turn the entire website into a game. The website must remain easy to navigate and usable.
+
+---
+
+# 3. COMPLETE SALON WEBSITE STRUCTURE
+
+Both concepts must contain all sections below.
+
+Do not remove important sections to make the design look minimal.
+
+You may reorganize the layouts creatively, but every required feature must remain accessible.
+
+## A. Header and Navigation
+
+Include:
+- Home
+- About
+- Services
+- Our Work
+- Our Team
+- Offers
+- Reviews
+- Contact
+
+Include a prominent Book Appointment button.
+
+Requirements:
+- Sticky navigation.
+- Smooth section navigation.
+- Premium hover effects.
+- Responsive mobile menu.
+- Animated menu opening.
+- Clear active section indicator.
+- Mobile sticky booking CTA.
+
+## B. Homepage Hero
+
+Include:
+- Salon branding.
+- Main headline.
+- Supporting description.
+- Hero visual or 3D scene.
+- Book Appointment CTA.
+- Explore Services CTA.
+- Trust indicators.
+- Optional promotional announcement.
+
+The hero must immediately communicate that this is a premium salon.
+
+## C. About the Salon
+
+Include:
+- Salon story.
+- Brand philosophy.
+- Mission and values.
+- Professional experience.
+- Quality standards.
+- Personalized customer care.
+- Products and techniques used.
+- Salon interior photography.
+
+Add optional statistics, but use clearly marked demo placeholders until real information is supplied.
+
+## D. Complete Salon Services Catalog
+
+This is one of the most important sections.
+
+Create a complete searchable and filterable service catalog.
+
+Every service must support:
+- Service name.
+- Description.
+- Service image or icon.
+- Price.
+- Duration.
+- Category.
+- Available staff.
+- Book Now CTA.
+
+All pricing and duration values must be editable through the existing admin system.
+
+### CATEGORY 1: HAIR SERVICES
+
+- Women's Haircut
+- Men's Haircut
+- Kids Haircut
+- Hair Styling
+- Blowout
+- Hair Wash
+- Hair Spa
+- Hair Coloring
+- Highlights
+- Balayage
+- Root Touch-Up
+- Keratin Treatment
+- Hair Smoothening
+- Hair Perm
+- Bridal Hairstyling
+- Hair Extensions
+- Scalp Treatment
+- Hair Repair Treatment
+
+### CATEGORY 2: BARBER AND GROOMING
+
+- Classic Haircut
+- Skin Fade
+- Taper Fade
+- Beard Trim
+- Beard Shaping
+- Hot Towel Shave
+- Razor Line-Up
+- Haircut + Beard Combo
+- Mustache Styling
+- Hair Wash + Styling
+- Head Shave
+- Kids Barber Cut
+
+### CATEGORY 3: NAIL SERVICES
+
+- Classic Manicure
+- Classic Pedicure
+- Gel Manicure
+- Gel Pedicure
+- Acrylic Nails
+- Nail Extensions
+- French Manicure
+- Nail Art
+- Nail Repair
+- Spa Manicure
+- Spa Pedicure
+- Nail Removal
+- Nail Polish Application
+- Luxury Hand and Foot Treatment
+
+### CATEGORY 4: EYEBROWS AND EYELASHES
+
+- Eyebrow Threading
+- Eyebrow Shaping
+- Eyebrow Tinting
+- Eyebrow Lamination
+- Eyelash Extensions
+- Classic Lash Extensions
+- Volume Lash Extensions
+- Lash Lift
+- Lash Tinting
+- Lash Removal
+- Brow Styling
+- Brow and Lash Package
+
+### CATEGORY 5: FACIAL AND SKINCARE
+
+- Classic Facial
+- Deep Cleansing Facial
+- Hydrating Facial
+- Anti-Aging Facial
+- Acne Treatment Facial
+- Brightening Facial
+- Chemical Peel
+- Skin Consultation
+- Face Scrub
+- Charcoal Mask
+- Luxury Facial
+- Skin Rejuvenation Treatment
+
+### CATEGORY 6: MAKEUP AND BRIDAL
+
+- Party Makeup
+- Professional Makeup
+- Bridal Makeup
+- Engagement Makeup
+- Photoshoot Makeup
+- Natural Makeup
+- Hairstyling + Makeup Package
+- Event Makeup
+- Bridesmaid Makeup
+- Bridal Trial Session
+
+### CATEGORY 7: WAXING AND THREADING
+
+- Full Face Waxing
+- Eyebrow Waxing
+- Upper Lip Waxing
+- Full Arms Waxing
+- Half Arms Waxing
+- Full Legs Waxing
+- Half Legs Waxing
+- Underarm Waxing
+- Full Body Waxing
+- Full Face Threading
+- Bikini Waxing
+- Brazilian Waxing
+
+### CATEGORY 8: SPA AND MASSAGE
+
+- Head Massage
+- Relaxing Massage
+- Aromatherapy Massage
+- Scalp Treatment
+- Body Scrub
+- Body Spa
+- Relaxation Package
+- Back Massage
+- Foot Massage
+- Luxury Spa Experience
+
+### CATEGORY 9: BEAUTY PACKAGES
+
+- Haircut + Styling Package
+- Haircut + Beard Combo
+- Manicure + Pedicure Package
+- Hair Spa + Haircut Package
+- Bridal Beauty Package
+- Complete Grooming Package
+- Facial + Skincare Package
+- Special Occasion Package
+
+Important:
+Not every salon offers every service. Admin must be able to enable, disable, add, edit or remove individual services and categories.
+
+Do not force all service categories to appear if the business does not offer them.
+
+Use realistic editable demo prices in USD. Clearly identify them as sample pricing until the business provides actual prices.
+
+## E. Advanced Service Discovery
+
+Add:
+- Search services.
+- Category filters.
+- Price display.
+- Duration display.
+- Popular services.
+- Recommended packages.
+- Service detail popup.
+- Related services.
+- Quick booking.
+
+Do not overwhelm visitors with a huge list. Use elegant expandable categories, tabs, filters and dedicated detail views.
+
+## F. Complete Online Appointment Booking
+
+Create a complete, responsive booking experience.
+
+### Booking Steps
+
+1. Select service category.
+2. Select service.
+3. Select staff member or choose Any Available Professional.
+4. Select date.
+5. Display available time slots.
+6. Enter customer details.
+7. Review booking summary.
+8. Confirm appointment.
+
+### Customer Details
+
+- Full Name.
+- Email.
+- Phone Number.
+- Optional WhatsApp Number.
+- Special Requests.
+- Preferred Staff Member.
+
+### Booking Summary
+
+Show:
+- Service.
+- Staff member.
+- Date.
+- Time.
+- Duration.
+- Price.
+- Customer details.
+
+### Booking Requirements
+
+- Validate all fields.
+- Prevent invalid date selections.
+- Prevent duplicate bookings.
+- Respect business opening hours.
+- Respect staff availability.
+- Handle unavailable time slots.
+- Store real appointments through the existing Supabase backend.
+- Show a clear success or failure message.
+- Provide booking reference if supported by the existing schema.
+- Support booking cancellation or rescheduling only if the existing backend and permissions support it.
+
+Never display a successful booking confirmation unless the database confirms that the booking was saved successfully.
+
+If payment is not configured, do not pretend that payment has been received.
+
+## G. Our Professional Team
+
+Create beautiful team profile cards.
+
+Sample team members:
+- Olivia Bennett – Senior Hair Stylist.
+- Sophia Martinez – Nail Artist.
+- Emma Wilson – Beauty & Lash Specialist.
+- James Anderson – Master Barber.
+- Isabella Taylor – Makeup Artist.
+
+Each profile should include:
+- Profile photograph.
+- Name.
+- Job title.
+- Biography.
+- Specialization.
+- Experience.
+- Available services.
+- Book With Me CTA.
+
+All sample profiles must be editable and replaceable through the admin system.
+
+## H. Our Work / Portfolio Gallery
+
+Include:
+- Hair transformations.
+- Hair coloring.
+- Balayage.
+- Nail art.
+- Eyelash extensions.
+- Makeup.
+- Bridal looks.
+- Men's haircuts.
+- Beard styling.
+- Facial treatments.
+- Salon interior.
+
+Features:
+- Masonry or editorial gallery.
+- Category filters.
+- Smooth image reveals.
+- Hover interactions.
+- Full-screen image viewer.
+- Before-and-after comparison slider.
+- Mobile-friendly gallery.
+
+Do not represent sample photos as verified work performed by the salon.
+
+## I. Customer Testimonials and Reviews
+
+Include:
+- Customer name.
+- Review.
+- Service received.
+- Star rating.
+- Review date.
+- Optional photograph.
+
+Features:
+- Interactive review carousel.
+- Smooth transitions.
+- Review submission form if supported.
+- Google Reviews link placeholder.
+
+Never fabricate real customer reviews or claim unverified Google ratings. Use clearly labeled illustrative demo reviews.
+
+## J. Offers and Special Packages
+
+Create promotional cards for:
+- Haircut + Beard Combo.
+- Manicure + Pedicure.
+- Hair Spa + Haircut.
+- Bridal Beauty Package.
+- Complete Grooming Package.
+- Seasonal Offers.
+- First Visit Offers.
+- Loyalty Packages.
+
+Include:
+- Package details.
+- Included services.
+- Duration.
+- Price.
+- Savings, only when accurately calculated.
+- Validity.
+- Book Now CTA.
+
+All offers must be editable from the admin dashboard.
+
+## K. Membership and Loyalty Program
+
+Create an optional loyalty section.
+
+Include:
+- Membership packages.
+- Monthly or annual membership options.
+- Member benefits.
+- Exclusive discounts.
+- Loyalty points.
+- Reward redemption.
+
+Keep this configurable. Do not invent real membership benefits or charge customers unless payment functionality has been explicitly implemented.
+
+## L. Gift Cards
+
+Create an attractive gift card section.
+
+Include:
+- Gift card designs.
+- Selectable gift amounts.
+- Recipient name.
+- Sender name.
+- Optional message.
+- Purchase CTA.
+
+Only enable actual purchases when a payment gateway is configured and connected. Otherwise, show a clearly labeled demo experience.
+
+## M. Salon Facilities and Amenities
+
+Create a dedicated section showcasing available salon facilities.
+
+Include configurable items such as:
+- Comfortable waiting area.
+- Premium styling stations.
+- Private treatment rooms.
+- Professional salon equipment.
+- Premium beauty products.
+- Hygienic tools and equipment.
+- Clean and relaxing environment.
+- Air-conditioned interiors.
+- Free Wi-Fi.
+- Refreshments.
+- Parking availability.
+- Accessible facilities.
+- Separate treatment areas where offered.
+- Online appointment booking.
+- Digital appointment reminders where configured.
+- Multiple payment methods where supported.
+
+Important: These are optional facility fields. Do not claim the salon provides an amenity unless the business has confirmed it.
+
+## N. Products and Brands
+
+Create an optional section for:
+- Hair care products.
+- Skin care products.
+- Nail care products.
+- Professional styling products.
+- Beauty brands used by the salon.
+
+Allow admin to manage product names, descriptions, images and brand logos.
+
+Do not invent partnerships or claim brand authorization.
+
+## O. Frequently Asked Questions
+
+Include an interactive FAQ accordion.
+
+Suggested questions:
+- How do I book an appointment?
+- Can I choose my stylist?
+- Can I reschedule my booking?
+- What payment methods are accepted?
+- Do you accept walk-ins?
+- What is your cancellation policy?
+- How early should I arrive?
+- Do you offer bridal packages?
+- Are consultations available?
+- Do you offer services for children?
+
+Answers must be editable through admin settings.
+
+## P. Contact and Location
+
+Include:
+- Business name.
+- Complete address.
+- City and country.
+- Phone.
+- Email.
+- WhatsApp.
+- Instagram.
+- Facebook.
+- TikTok.
+- Business hours.
+- Google Maps integration.
+- Get Directions.
+- Call Now.
+- WhatsApp Now.
+- Contact form.
+
+Do not invent real business information. Use editable placeholders.
+
+## Q. Business Hours
+
+Create a clear weekly schedule.
+
+Include:
+- Monday to Sunday.
+- Opening time.
+- Closing time.
+- Break time if applicable.
+- Closed days.
+- Holiday hours.
+
+Business hours must be configurable from admin.
+
+## R. Footer
+
+Include:
+- Logo.
+- Brand tagline.
+- Quick links.
+- Service categories.
+- Contact information.
+- Business hours.
+- Social media links.
+- Privacy Policy.
+- Terms and Conditions.
+- Cancellation Policy.
+- Copyright.
+- DigiNest website credit.
+
+---
+
+# 4. ADVANCED 3D AND INTERACTION REQUIREMENTS
+
+The 3D experience must be visually impressive but should never make the website difficult to use.
+
+Use technologies appropriate to the existing project:
+
+- Three.js.
+- React Three Fiber where suitable.
+- Drei.
+- GSAP.
+- ScrollTrigger.
+- Framer Motion.
+- WebGL shaders where appropriate.
+- CSS 3D transforms.
+- Smooth scrolling with a lightweight solution.
+
+Do not install unnecessary libraries if the project already has suitable alternatives.
+
+### Required 3D Effects
+
+1. Interactive 3D hero environment.
+2. Scroll-driven camera transitions.
+3. Mouse-follow parallax.
+4. Floating 3D elements.
+5. Realistic lighting and shadows.
+6. Glassmorphism where visually appropriate.
+7. Depth-based section reveals.
+8. Smooth 3D object transitions.
+9. Interactive service cards.
+10. Animated image galleries.
+11. Premium loading animation.
+12. Smooth navigation transitions.
+13. Interactive hover effects.
+14. Subtle particle effects.
+15. Premium page transitions.
+
+### Micro-Interactions
+
+- Magnetic CTA buttons.
+- Smooth hover states.
+- Animated navigation indicators.
+- Interactive card tilt.
+- Cursor-reactive decorative objects.
+- Animated booking steps.
+- Smooth modal transitions.
+- Image zoom and reveal.
+- Animated success and error states.
+- Scroll progress indicator.
+
+Keep all effects polished and purposeful.
+
+Do not use excessive animations, constant movement or distracting effects.
+
+---
+
+# 5. PREMIUM USER EXPERIENCE
+
+The visitor must be able to find information and book appointments easily.
+
+Prioritize:
+- Clear navigation.
+- Readable text.
+- Easy service discovery.
+- Transparent prices.
+- Clear service durations.
+- Simple booking.
+- Trust-building information.
+- Mobile usability.
+- Accessible controls.
+- Fast loading.
+
+The website must remain usable without a mouse.
+
+Support:
+- Keyboard navigation.
+- Visible focus states.
+- Accessible forms.
+- Appropriate contrast.
+- Reduced motion preferences.
+
+Provide a beautiful fallback when WebGL is unavailable or disabled.
+
+---
+
+# 6. ADMIN DASHBOARD REQUIREMENTS
+
+Preserve the existing admin dashboard and improve its appearance without changing the existing authentication or data access behavior.
+
+Admin must be able to manage, where supported by the existing database:
+
+### Business Settings
+- Salon name.
+- Logo.
+- Tagline.
+- Description.
+- Brand colors.
+- Hero content.
+- Contact details.
+- Address.
+- Business hours.
+- Social media links.
+
+### Service Management
+- Add service.
+- Edit service.
+- Delete or deactivate service.
+- Change category.
+- Change price.
+- Change duration.
+- Upload service image.
+- Set availability.
+
+### Booking Management
+- View appointments.
+- View customer details.
+- Filter bookings.
+- Update booking status.
+- Manage availability.
+- Cancel or reschedule where supported.
+
+### Staff Management
+- Add staff.
+- Edit profiles.
+- Set specializations.
+- Manage availability.
+- Assign services.
+
+### Gallery Management
+- Add images.
+- Update images.
+- Delete images.
+- Organize categories.
+
+### Offers and Packages
+- Create offers.
+- Update pricing.
+- Set validity.
+- Enable or disable promotions.
+
+### Other Management
+- Reviews.
+- FAQs.
+- Memberships.
+- Gift cards.
+- Products.
+- Facilities.
+- Business information.
+
+Do not promise functionality that does not exist in the database. Reuse existing data structures and add only safe, compatible extensions where genuinely required.
+
+---
+
+# 7. TWO WEBSITE VARIANTS MUST SHARE FUNCTIONALITY
+
+This is a strict requirement.
+
+Both concepts must use:
+- Identical service catalog.
+- Identical categories.
+- Identical booking functionality.
+- Identical staff structure.
+- Identical business information structure.
+- Identical admin management.
+- Same Supabase project.
+- Same database.
+- Same authentication system.
+- Same security rules.
+
+Only the visual presentation and experience should differ.
+
+Preferred architecture:
+
+- Shared backend and business logic.
+- Shared service and booking components where practical.
+- Shared Supabase client.
+- Separate design themes and page compositions.
+- Separate 3D experiences.
+- Separate visual assets.
+
+Provide two clearly accessible website variants:
+
+**Variant A:** `/concept-a`  
+**Variant B:** `/concept-b`
+
+If the existing routing architecture makes these paths unsuitable, use an equivalent clear route structure without breaking current URLs.
+
+Both should be independently previewable and deployable as separate samples if required.
+
+Do not duplicate or create separate production databases for the two designs.
+
+---
+
+# 8. PERFORMANCE AND OPTIMIZATION
+
+A premium website must also be fast.
+
+Requirements:
+- Lazy-load 3D scenes.
+- Lazy-load images.
+- Use WebP or AVIF where appropriate.
+- Optimize 3D assets.
+- Use compressed GLB/GLTF models.
+- Reduce unnecessary draw calls.
+- Avoid large uncompressed textures.
+- Split code into logical chunks.
+- Avoid unnecessary re-renders.
+- Use efficient animation loops.
+- Pause or reduce animations when off-screen.
+- Load critical content first.
+- Avoid layout shifts.
+- Optimize fonts.
+- Use appropriate caching.
+- Avoid blocking the main thread.
+
+### Device Optimization
+
+Desktop:
+- Full premium 3D experience.
+
+Tablet:
+- Optimized 3D and responsive layout.
+
+Mobile:
+- Lightweight 3D scenes.
+- Touch-friendly interactions.
+- Optimized images.
+- Reduced particle counts.
+- Simplified shaders when necessary.
+
+If the device cannot handle advanced 3D, automatically show a high-quality static or CSS-animated fallback.
+
+Respect `prefers-reduced-motion`.
+
+Do not sacrifice booking usability for visual effects.
+
+Target Lighthouse scores of 90+ for Performance, Accessibility, Best Practices and SEO where feasible. These are targets, not guaranteed results.
+
+---
+
+# 9. SEO AND LOCAL BUSINESS OPTIMIZATION
+
+Implement:
+- Unique page titles.
+- Meta descriptions.
+- Open Graph tags.
+- Canonical URLs.
+- Image alt text.
+- Sitemap.
+- Robots.txt.
+- Semantic HTML.
+- LocalBusiness or appropriate salon structured data.
+- Service structured data where appropriate.
+- Mobile-friendly design.
+- Fast page loading.
+
+Use actual business details once configured. Do not publish fake addresses, reviews or ratings.
+
+Target search terms naturally:
+- Hair Salon Near Me.
+- Beauty Salon.
+- Nail Salon.
+- Barber Shop.
+- Hair Styling.
+- Eyelash Extensions.
+- Facial Treatments.
+- Bridal Makeup.
+- Spa Services.
+- Online Salon Booking.
+
+---
+
+# 10. DEVELOPMENT WORKFLOW
+
+Follow these phases in order.
+
+### PHASE 1: AUDIT THE EXISTING PROJECT
+
+Before editing:
+- Inspect all project files.
+- Understand the framework and dependencies.
+- Identify all routes.
+- Identify the Supabase setup.
+- Identify existing database tables.
+- Identify admin login.
+- Identify admin dashboard.
+- Identify booking functionality.
+- Identify all currently working features.
+
+Create an internal checklist of functionality that must be preserved.
+
+Do not start by replacing the project.
+
+### PHASE 2: PLAN THE TWO DESIGNS
+
+Define:
+- Design system A.
+- Design system B.
+- Color palettes.
+- Typography.
+- Layouts.
+- Animation direction.
+- 3D scenes.
+- Mobile behavior.
+
+Ensure both concepts are visually distinct.
+
+### PHASE 3: IMPLEMENT THE DESIGNS
+
+Build both concepts using the existing project architecture.
+
+Preserve shared business logic and Supabase integration.
+
+Implement all required salon sections and services.
+
+### PHASE 4: CONNECT ALL FUNCTIONALITY
+
+Test:
+- Navigation.
+- Service filters.
+- Service search.
+- Booking flow.
+- Form validation.
+- Supabase reads.
+- Supabase writes.
+- Admin login.
+- Protected routes.
+- Admin service management.
+- Admin booking management.
+- Gallery.
+- Contact forms.
+
+### PHASE 5: FINAL QA
+
+Check:
+- No broken routes.
+- No missing images.
+- No console errors.
+- No broken Supabase calls.
+- No fake booking confirmations.
+- No non-functional buttons.
+- No broken admin login.
+- No mobile overflow.
+- No horizontal scrolling.
+- No animation blocking.
+- No accessibility regressions.
+
+Test both website variants independently.
+
+### PHASE 6: FINAL DELIVERY
+
+Provide:
+1. Working Concept A.
+2. Working Concept B.
+3. Routes to preview both concepts.
+4. Summary of completed features.
+5. Summary of existing backend functionality preserved.
+6. Any database migrations required, if applicable.
+7. Any remaining limitations.
+8. Confirmation of admin login and booking tests.
+
+Do not report a test as successful unless it was actually performed.
+
+---
+
+# 11. FINAL NON-NEGOTIABLE RULES
+
+- Do not delete the existing project.
+- Do not rebuild the backend from scratch.
+- Do not disconnect Supabase.
+- Do not replace the existing admin login.
+- Do not break existing authentication.
+- Do not reset the database.
+- Do not remove existing working features.
+- Do not use fake booking success messages.
+- Do not use fake business information as verified facts.
+- Do not create two visually similar websites.
+- Do not create a static-only mockup.
+- Do not leave important buttons non-functional.
+- Do not let 3D effects slow down or block the booking experience.
+- Do not compromise mobile responsiveness.
+
+If a requirement conflicts with existing functionality, preserve the working functionality first and implement the new feature in a backward-compatible way.
+
+# FINAL OBJECTIVE
+
+Create TWO extraordinary, international-quality, 3D interactive salon websites for DigiNest.
+
+Both must provide the complete facilities and services expected from a professional salon website.
+
+Concept A should feel like an elegant Apple-inspired luxury digital experience.
+
+Concept B should feel like a creative, futuristic, immersive 3D beauty world.
+
+A salon owner should be impressed within the first few seconds, enjoy exploring the website and find it extremely easy to book an appointment.
+
+Most importantly, both samples must be fully functional, connected to the existing Supabase backend and compatible with the existing working admin login.
+
+**DESIGN DIFFERENTLY. KEEP THE SAME FUNCTIONALITY. PRESERVE THE EXISTING BACKEND. BUILD BOTH COMPLETELY.**
