@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
@@ -24,7 +23,6 @@ import type { PortfolioItem, SalonService } from '../types/salon';
 import { BeforeAfterSlider } from '../components/shared/BeforeAfterSlider';
 import { BookingModal } from '../components/shared/BookingModal';
 import { CanvasErrorBoundary } from '../components/shared/CanvasErrorBoundary';
-import { ConceptFloatingSwitcher } from '../components/shared/ConceptFloatingSwitcher';
 import { SafeImage } from '../components/shared/SafeImage';
 import { ServiceDetailModal } from '../components/shared/ServiceDetailModal';
 import { ThemeModeToggle } from '../components/shared/ThemeModeToggle';
@@ -309,22 +307,15 @@ export const ConceptAPage: React.FC = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3 py-2 rounded-lg text-sm font-medium text-stone-800 dark:text-stone-200 hover:bg-stone-200/50 dark:hover:bg-white/10"
               >
-                Reviews
+                Reviews &amp; FAQ
               </a>
-              <Link
-                to="/concept-b"
+              <a
+                href="#contact"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2 rounded-lg text-sm font-medium text-[#8C6D3F] dark:text-[#D4B47C] hover:bg-stone-200/50 dark:hover:bg-white/10"
+                className="px-3 py-2 rounded-lg text-sm font-medium text-stone-800 dark:text-stone-200 hover:bg-stone-200/50 dark:hover:bg-white/10"
               >
-                View Concept B
-              </Link>
-              <Link
-                to="/admin"
-                onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2 rounded-lg text-sm font-medium text-stone-700 dark:text-stone-300 hover:bg-stone-200/50 dark:hover:bg-white/10"
-              >
-                Admin Portal
-              </Link>
+                Hours &amp; Map
+              </a>
             </div>
             <button
               type="button"
@@ -1472,12 +1463,8 @@ export const ConceptAPage: React.FC = () => {
               <a href="#work" className="hover:text-white">Our Work</a>
               <a href="#team" className="hover:text-white">Our Team</a>
               <a href="#offers" className="hover:text-white">Offers &amp; Packages</a>
-              <Link to="/concept-b" className="text-[#D4B47C] hover:underline">
-                Explore Concept B · Aura Cosmos
-              </Link>
-              <Link to="/admin" className="text-stone-300 hover:text-white">
-                Admin Dashboard
-              </Link>
+              <a href="#reviews" className="hover:text-white">Reviews &amp; FAQ</a>
+              <a href="#contact" className="hover:text-white">Visit &amp; Hours</a>
             </div>
           </div>
 
@@ -1599,7 +1586,6 @@ export const ConceptAPage: React.FC = () => {
         onSelectRelated={(srv) => setDetailService(srv)}
       />
       <BookingModal variant="concept-a" />
-      <ConceptFloatingSwitcher current="concept-a" />
     </div>
   );
 };

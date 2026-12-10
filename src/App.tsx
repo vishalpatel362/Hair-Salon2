@@ -11,9 +11,10 @@ export default function App() {
     <SalonProvider>
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<ShowcaseHubPage />} />
+          <Route path="/" element={<ConceptAPage />} />
           <Route path="/concept-a" element={<ConceptAPage />} />
           <Route path="/concept-b" element={<ConceptBPage />} />
+          <Route path="/hub" element={<ShowcaseHubPage />} />
           <Route path="/admin/login" element={<AdminLoginPage />} />
           <Route path="/admin" element={<AdminDashboardPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
